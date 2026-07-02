@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { Calendar, Phone, CheckCircle2, MapPin } from 'lucide-react';
 import { CLINIC_INFO } from '../data';
-import heroImg from '../assets/images/happy_smiles_hero_1782966808518.jpg';
+import heroImg from '../../Image/WhatsApp Image 2026-07-02 at 9.59.24 AM.jpeg';
 
 export default function Hero() {
   const scrollToSection = (id: string) => {
